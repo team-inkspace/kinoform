@@ -1,0 +1,6 @@
+{
+  "name": "Kinoform",
+  "description": "A premium monochrome video social network with a custom adaptive video player, Shorts, creator channels, live streaming, Creator Studio, and Supabase integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

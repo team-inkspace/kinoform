@@ -1,0 +1,708 @@
+{
+  "adminCredentialHash": "83d875b21b5486841535bc2111698487:536fcbca852ff2b0d8c04c2f8dd1f6147b9c3cb9a46d74672dd1fc727c7c809f1673d6b845a920daa6db9685b9acee606c4f8c0da3bfedad725454686f944502",
+  "channels": [
+    {
+      "id": "ch-atelier-nocturne",
+      "ownerId": "u-elena-rostova",
+      "name": "Atelier Nocturne",
+      "handle": "@ateliernocturne",
+      "description": "Long-form visual essays on brutalist architecture, natural light, and spatial silence. Filmed on 35mm and large-format digital.",
+      "avatarUrl": "/src/assets/images/avatar_director_1798450996288.jpg",
+      "bannerUrl": "/src/assets/images/thumb_arch_concrete_1798450994617.jpg",
+      "subscriberCount": 184200,
+      "totalViews": 4820400,
+      "verified": true,
+      "monetisationStatus": "approved",
+      "websiteUrl": "https://kinoform.example/atelier",
+      "featuredVideoId": "vid-concrete-light",
+      "createdAt": "2025-11-03T10:13:28.585Z"
+    },
+    {
+      "id": "ch-monolith-optics",
+      "ownerId": "u-soren-lind",
+      "name": "Monolith Optics",
+      "handle": "@monolithoptics",
+      "description": "Cinematography craft, anamorphic glass breakdowns, lighting ratios, and camera movement studies from working cinematographers.",
+      "avatarUrl": "/src/assets/images/thumb_film_camera_1798450992570.jpg",
+      "bannerUrl": "/src/assets/images/thumb_film_camera_1798450992570.jpg",
+      "subscriberCount": 96400,
+      "totalViews": 2180900,
+      "verified": true,
+      "monetisationStatus": "approved",
+      "featuredVideoId": "vid-anamorphic-craft",
+      "createdAt": "2026-02-21T10:13:28.585Z"
+    },
+    {
+      "id": "ch-voltage-studies",
+      "ownerId": "u-kenji-mori",
+      "name": "Voltage Studies",
+      "handle": "@voltagestudies",
+      "description": "Analog synthesis, tape loops, minimalist sound design, and field recordings composed live in single takes.",
+      "avatarUrl": "/src/assets/images/thumb_analog_synth_1798450992887.jpg",
+      "bannerUrl": "/src/assets/images/thumb_analog_synth_1798450992887.jpg",
+      "subscriberCount": 62800,
+      "totalViews": 1345200,
+      "verified": true,
+      "monetisationStatus": "approved",
+      "featuredVideoId": "vid-modular-harmony",
+      "createdAt": "2026-04-07T10:13:28.585Z"
+    },
+    {
+      "id": "ch-field-notes",
+      "ownerId": "u-hana-kato",
+      "name": "Field Notes",
+      "handle": "@fieldnotes",
+      "description": "Static-tripod atmospheric cinema recorded across quiet coastal towns, railway lines, and late-night urban alleys.",
+      "avatarUrl": "/src/assets/images/thumb_tokyo_rain_1798450993884.jpg",
+      "bannerUrl": "/src/assets/images/thumb_tokyo_rain_1798450993884.jpg",
+      "subscriberCount": 141900,
+      "totalViews": 6410800,
+      "verified": true,
+      "monetisationStatus": "approved",
+      "featuredVideoId": "vid-tokyo-rain",
+      "createdAt": "2025-08-15T10:13:28.585Z"
+    }
+  ],
+  "videos": [
+    {
+      "id": "vid-concrete-light",
+      "channelId": "ch-atelier-nocturne",
+      "channelName": "Atelier Nocturne",
+      "channelHandle": "@ateliernocturne",
+      "channelAvatar": "/src/assets/images/avatar_director_1798450996288.jpg",
+      "channelVerified": true,
+      "ownerId": "u-elena-rostova",
+      "title": "Concrete & Silence: How Brutalist Form Shapes Morning Light",
+      "description": "An architectural study filmed across three concrete pavilions between 05:30 and 08:00. We examine board-formed grain, deep shadow ratios, and why silence matters in civic spaces.\n\nChapters:\n00:00 Morning shadow planes\n00:04 Brutalist stair geometry\n00:09 Cantilever & acoustic stillness\n\nAdaptive HLS playback is enabled with 720p and 480p renditions served directly from this instance.",
+      "category": "Education",
+      "tags": [
+        "architecture",
+        "brutalism",
+        "cinema",
+        "design"
+      ],
+      "hashtags": [
+        "#architecture",
+        "#brutalism",
+        "#monochrome"
+      ],
+      "videoUrl": "/media/arch_concrete.mp4",
+      "hlsUrl": "/media/hls/arch/master.m3u8",
+      "thumbnailUrl": "/src/assets/images/thumb_arch_concrete_1798450994617.jpg",
+      "durationSeconds": 14,
+      "qualities": [
+        "720p",
+        "480p"
+      ],
+      "subtitles": [
+        {
+          "lang": "en",
+          "label": "English",
+          "src": "/media/vtt/arch_concrete_en.vtt"
+        }
+      ],
+      "visibility": "public",
+      "processingStatus": "ready",
+      "audience": "general",
+      "allowDownloads": true,
+      "viewCount": 418920,
+      "likeCount": 28410,
+      "dislikeCount": 312,
+      "commentCount": 3,
+      "isFeatured": true,
+      "createdAt": "2026-12-26T10:13:28.585Z"
+    },
+    {
+      "id": "vid-anamorphic-craft",
+      "channelId": "ch-monolith-optics",
+      "channelName": "Monolith Optics",
+      "channelHandle": "@monolithoptics",
+      "channelAvatar": "/src/assets/images/thumb_film_camera_1798450992570.jpg",
+      "channelVerified": true,
+      "ownerId": "u-soren-lind",
+      "title": "40mm Anamorphic on a Quiet Stage — Lighting & Optical Separation",
+      "description": "Breaking down our single-key rim lighting setup around a matte black cinema rig. Includes lens breathing notes, silver bounce placement, and subtle halation testing.",
+      "category": "Technology",
+      "tags": [
+        "cinematography",
+        "anamorphic",
+        "lighting",
+        "optics"
+      ],
+      "hashtags": [
+        "#cinematography",
+        "#optics",
+        "#filmmaking"
+      ],
+      "videoUrl": "/media/film_camera.mp4",
+      "thumbnailUrl": "/src/assets/images/thumb_film_camera_1798450992570.jpg",
+      "durationSeconds": 10,
+      "qualities": [
+        "720p"
+      ],
+      "subtitles": [
+        {
+          "lang": "en",
+          "label": "English",
+          "src": "/media/vtt/film_camera_en.vtt"
+        }
+      ],
+      "visibility": "public",
+      "processingStatus": "ready",
+      "audience": "general",
+      "allowDownloads": true,
+      "viewCount": 263450,
+      "likeCount": 19240,
+      "dislikeCount": 184,
+      "commentCount": 1,
+      "isFeatured": false,
+      "createdAt": "2026-12-23T10:13:28.585Z"
+    },
+    {
+      "id": "vid-modular-harmony",
+      "channelId": "ch-voltage-studies",
+      "channelName": "Voltage Studies",
+      "channelHandle": "@voltagestudies",
+      "channelAvatar": "/src/assets/images/thumb_analog_synth_1798450992887.jpg",
+      "channelVerified": true,
+      "ownerId": "u-kenji-mori",
+      "title": "Subharmonic Analog Patch: Building Warmth With Two Oscillators",
+      "description": "Recorded straight to stereo without post-compression. Exploring slow voltage modulation, subtle tremolo depth, and low-pass resonance curves on brushed aluminum hardware.",
+      "category": "Music",
+      "tags": [
+        "analog",
+        "synthesizer",
+        "ambient",
+        "sounddesign"
+      ],
+      "hashtags": [
+        "#synth",
+        "#ambient",
+        "#analog"
+      ],
+      "videoUrl": "/media/analog_synth.mp4",
+      "thumbnailUrl": "/src/assets/images/thumb_analog_synth_1798450992887.jpg",
+      "durationSeconds": 10,
+      "qualities": [
+        "720p"
+      ],
+      "subtitles": [
+        {
+          "lang": "en",
+          "label": "English",
+          "src": "/media/vtt/analog_synth_en.vtt"
+        }
+      ],
+      "visibility": "public",
+      "processingStatus": "ready",
+      "audience": "general",
+      "allowDownloads": false,
+      "viewCount": 148300,
+      "likeCount": 11850,
+      "dislikeCount": 95,
+      "commentCount": 0,
+      "isFeatured": false,
+      "createdAt": "2026-12-20T10:13:28.585Z"
+    },
+    {
+      "id": "vid-tokyo-rain",
+      "channelId": "ch-field-notes",
+      "channelName": "Field Notes",
+      "channelHandle": "@fieldnotes",
+      "channelAvatar": "/src/assets/images/thumb_tokyo_rain_1798450993884.jpg",
+      "channelVerified": true,
+      "ownerId": "u-hana-kato",
+      "title": "Midnight Rain in Yanaka — Static 35mm Ambience & Field Audio",
+      "description": "Captured from a low tripod angle during steady autumn rainfall. Uncut perspective, natural tungsten storefront glow, and filtered stereo field recording.",
+      "category": "Entertainment",
+      "tags": [
+        "tokyo",
+        "rain",
+        "ambience",
+        "documentary"
+      ],
+      "hashtags": [
+        "#tokyo",
+        "#ambience",
+        "#fieldrecording"
+      ],
+      "videoUrl": "/media/tokyo_rain.mp4",
+      "thumbnailUrl": "/src/assets/images/thumb_tokyo_rain_1798450993884.jpg",
+      "durationSeconds": 10,
+      "qualities": [
+        "720p"
+      ],
+      "subtitles": [
+        {
+          "lang": "en",
+          "label": "English",
+          "src": "/media/vtt/tokyo_rain_en.vtt"
+        }
+      ],
+      "visibility": "public",
+      "processingStatus": "ready",
+      "audience": "general",
+      "allowDownloads": true,
+      "viewCount": 612701,
+      "likeCount": 44120,
+      "dislikeCount": 410,
+      "commentCount": 1,
+      "isFeatured": false,
+      "createdAt": "2026-12-16T10:13:28.585Z"
+    }
+  ],
+  "shorts": [
+    {
+      "id": "short-coastal-mist",
+      "channelId": "ch-field-notes",
+      "channelName": "Field Notes",
+      "channelHandle": "@fieldnotes",
+      "channelAvatar": "/src/assets/images/thumb_tokyo_rain_1798450993884.jpg",
+      "channelVerified": true,
+      "ownerId": "u-hana-kato",
+      "title": "First Fog Over the Basalt Cliffs",
+      "description": "Six minutes after sunrise on the north Atlantic ridge. Handheld monochrome test.",
+      "hashtags": [
+        "#coastal",
+        "#monochrome",
+        "#shortfilm"
+      ],
+      "audioLabel": "Field Notes — North Ridge Ocean Wind",
+      "videoUrl": "/media/shorts/coastal_mist.mp4",
+      "thumbnailUrl": "/src/assets/images/short_coastal_mist_1798450995389.jpg",
+      "durationSeconds": 8,
+      "viewCount": 284100,
+      "likeCount": 31420,
+      "dislikeCount": 192,
+      "commentCount": 2,
+      "createdAt": "2026-12-27T10:13:28.585Z"
+    },
+    {
+      "id": "short-concrete-axis",
+      "channelId": "ch-atelier-nocturne",
+      "channelName": "Atelier Nocturne",
+      "channelHandle": "@ateliernocturne",
+      "channelAvatar": "/src/assets/images/avatar_director_1798450996288.jpg",
+      "channelVerified": true,
+      "ownerId": "u-elena-rostova",
+      "title": "Shadow Line Moving Across Raw Concrete",
+      "description": "One vertical study of morning geometry.",
+      "hashtags": [
+        "#architecture",
+        "#minimal",
+        "#light"
+      ],
+      "audioLabel": "Atelier Nocturne — Concrete Drone",
+      "videoUrl": "/media/shorts/coastal_mist.mp4",
+      "thumbnailUrl": "/src/assets/images/thumb_arch_concrete_1798450994617.jpg",
+      "durationSeconds": 8,
+      "viewCount": 112600,
+      "likeCount": 14200,
+      "dislikeCount": 84,
+      "commentCount": 1,
+      "createdAt": "2026-12-25T10:13:28.585Z"
+    },
+    {
+      "id": "short-lens-knurling",
+      "channelId": "ch-monolith-optics",
+      "channelName": "Monolith Optics",
+      "channelHandle": "@monolithoptics",
+      "channelAvatar": "/src/assets/images/thumb_film_camera_1798450992570.jpg",
+      "channelVerified": true,
+      "ownerId": "u-soren-lind",
+      "title": "Rack Focus Mechanics at T2.0",
+      "description": "Precision machined focus throws under silver rim illumination.",
+      "hashtags": [
+        "#optics",
+        "#cinema",
+        "#gear"
+      ],
+      "audioLabel": "Monolith Optics — Stage Silence",
+      "videoUrl": "/media/shorts/coastal_mist.mp4",
+      "thumbnailUrl": "/src/assets/images/thumb_film_camera_1798450992570.jpg",
+      "durationSeconds": 8,
+      "viewCount": 94800,
+      "likeCount": 9810,
+      "dislikeCount": 41,
+      "commentCount": 0,
+      "createdAt": "2026-12-24T10:13:28.585Z"
+    }
+  ],
+  "comments": [
+    {
+      "id": "cmt-1",
+      "targetType": "video",
+      "targetId": "vid-concrete-light",
+      "parentId": null,
+      "authorId": "u-soren-lind",
+      "authorName": "Soren Lind",
+      "authorHandle": "@monolithoptics",
+      "authorAvatar": "/src/assets/images/thumb_film_camera_1798450992570.jpg",
+      "body": "The contrast ratio across the diagonal stair shadow is extraordinary. You let the darks hold real weight instead of lifting everything flat.",
+      "likeCount": 284,
+      "isPinned": true,
+      "isHearted": true,
+      "isRemoved": false,
+      "createdAt": "2026-12-27T10:13:28.585Z"
+    },
+    {
+      "id": "cmt-2",
+      "targetType": "video",
+      "targetId": "vid-concrete-light",
+      "parentId": "cmt-1",
+      "authorId": "u-elena-rostova",
+      "authorName": "Elena Rostova",
+      "authorHandle": "@ateliernocturne",
+      "authorAvatar": "/src/assets/images/avatar_director_1798450996288.jpg",
+      "body": "Thank you Soren. Waiting for the 06:15 solar angle made the whole shoot possible without a single bounce flag.",
+      "likeCount": 91,
+      "isPinned": false,
+      "isHearted": false,
+      "isRemoved": false,
+      "createdAt": "2026-12-27T10:13:28.585Z"
+    },
+    {
+      "id": "cmt-3",
+      "targetType": "video",
+      "targetId": "vid-concrete-light",
+      "parentId": null,
+      "authorId": "u-kenji-mori",
+      "authorName": "Kenji Mori",
+      "authorHandle": "@voltagestudies",
+      "authorAvatar": "/src/assets/images/thumb_analog_synth_1798450992887.jpg",
+      "body": "Paired this with the low harmonic bed — feels genuinely meditative. Instant save to my architecture study playlist.",
+      "likeCount": 64,
+      "isPinned": false,
+      "isHearted": true,
+      "isRemoved": false,
+      "createdAt": "2026-12-26T10:13:28.585Z"
+    },
+    {
+      "id": "cmt-4",
+      "targetType": "video",
+      "targetId": "vid-anamorphic-craft",
+      "parentId": null,
+      "authorId": "u-hana-kato",
+      "authorName": "Hana Kato",
+      "authorHandle": "@fieldnotes",
+      "authorAvatar": "/src/assets/images/thumb_tokyo_rain_1798450993884.jpg",
+      "body": "Matte anodized housings are such a pleasure to light. Zero stray specular flares.",
+      "likeCount": 48,
+      "isPinned": false,
+      "isHearted": false,
+      "isRemoved": false,
+      "createdAt": "2026-12-25T10:13:28.585Z"
+    },
+    {
+      "id": "cmt-5",
+      "targetType": "video",
+      "targetId": "vid-tokyo-rain",
+      "parentId": null,
+      "authorId": "u-elena-rostova",
+      "authorName": "Elena Rostova",
+      "authorHandle": "@ateliernocturne",
+      "authorAvatar": "/src/assets/images/avatar_director_1798450996288.jpg",
+      "body": "The wet stone reflections feel like a printed darkroom contact sheet. Wonderful restraint.",
+      "likeCount": 152,
+      "isPinned": true,
+      "isHearted": true,
+      "isRemoved": false,
+      "createdAt": "2026-12-22T10:13:28.585Z"
+    }
+  ],
+  "playlists": [
+    {
+      "id": "pl-monochrome-study",
+      "ownerId": "u-elena-rostova",
+      "title": "Monochrome Form & Light",
+      "description": "Reference essays studying architectural shadows, lenses, and night reflections.",
+      "visibility": "public",
+      "videoIds": [
+        "vid-concrete-light",
+        "vid-anamorphic-craft",
+        "vid-tokyo-rain"
+      ],
+      "createdAt": "2026-12-18T10:13:28.585Z"
+    }
+  ],
+  "subscriptions": [
+    "ch-atelier-nocturne",
+    "ch-field-notes"
+  ],
+  "watchLater": [
+    "vid-anamorphic-craft"
+  ],
+  "watchHistory": [
+    {
+      "videoId": "vid-tokyo-rain",
+      "progressSeconds": 3.254534,
+      "durationSeconds": 10,
+      "watchedAt": "2026-12-28T10:14:04.232Z"
+    },
+    {
+      "videoId": "vid-concrete-light",
+      "progressSeconds": 4,
+      "durationSeconds": 14,
+      "watchedAt": "2026-12-28T10:13:28.585Z"
+    }
+  ],
+  "reactions": {},
+  "commentLikes": [],
+  "postLikes": [],
+  "pollVotes": {},
+  "notifications": [
+    {
+      "id": "ntf-1",
+      "type": "upload",
+      "title": "Atelier Nocturne uploaded a new film",
+      "body": "Concrete & Silence: How Brutalist Form Shapes Morning Light",
+      "videoId": "vid-concrete-light",
+      "isRead": false,
+      "createdAt": "2026-12-28T10:13:28.585Z"
+    },
+    {
+      "id": "ntf-2",
+      "type": "reply",
+      "title": "Soren Lind commented on Concrete & Silence",
+      "body": "The contrast ratio across the diagonal stair shadow is extraordinary.",
+      "videoId": "vid-concrete-light",
+      "isRead": false,
+      "createdAt": "2026-12-27T10:13:28.585Z"
+    }
+  ],
+  "communityPosts": [
+    {
+      "id": "post-1",
+      "channelId": "ch-atelier-nocturne",
+      "channelName": "Atelier Nocturne",
+      "channelAvatar": "/src/assets/images/avatar_director_1798450996288.jpg",
+      "ownerId": "u-elena-rostova",
+      "postType": "poll",
+      "content": "Which location should we film next for the winter architectural monochrome series?",
+      "pollOptions": [
+        {
+          "id": "opt-1",
+          "label": "Brutalist Civic Libraries, Northern Europe",
+          "votes": 1482
+        },
+        {
+          "id": "opt-2",
+          "label": "Poured-Concrete Museums, Kyoto & Naoshima",
+          "votes": 2104
+        },
+        {
+          "id": "opt-3",
+          "label": "Post-Industrial Silos, Rotterdam",
+          "votes": 894
+        }
+      ],
+      "likeCount": 642,
+      "commentCount": 18,
+      "createdAt": "2026-12-26T10:13:28.585Z"
+    },
+    {
+      "id": "post-2",
+      "channelId": "ch-monolith-optics",
+      "channelName": "Monolith Optics",
+      "channelAvatar": "/src/assets/images/thumb_film_camera_1798450992570.jpg",
+      "ownerId": "u-soren-lind",
+      "postType": "announcement",
+      "content": "Our full anamorphic optical comparison notes and custom LUT reference sheet are now live in the channel description of this week’s upload.",
+      "likeCount": 318,
+      "commentCount": 12,
+      "createdAt": "2026-12-24T10:13:28.585Z"
+    }
+  ],
+  "liveStreams": [
+    {
+      "id": "live-stage-session",
+      "channelId": "ch-voltage-studies",
+      "channelName": "Voltage Studies",
+      "channelAvatar": "/src/assets/images/thumb_analog_synth_1798450992887.jpg",
+      "ownerId": "u-kenji-mori",
+      "title": "Late Night Modular Session — Room Acoustics & Slow Drone Architecture",
+      "description": "Real-time WebSocket chat and presence room. Attach any external RTMP/HLS live ingest URL in Creator Studio to broadcast directly.",
+      "thumbnailUrl": "/src/assets/images/thumb_analog_synth_1798450992887.jpg",
+      "playbackUrl": "/media/hls/arch/master.m3u8",
+      "streamStatus": "live",
+      "viewerCount": 1,
+      "slowModeSeconds": 0,
+      "blockedWords": [
+        "spam",
+        "scam"
+      ],
+      "startedAt": "2026-12-28T10:13:28.585Z",
+      "createdAt": "2026-12-28T10:13:28.585Z"
+    }
+  ],
+  "liveChatMessages": [
+    {
+      "id": "lc-1",
+      "streamId": "live-stage-session",
+      "authorId": "u-kenji-mori",
+      "authorName": "Voltage Studies",
+      "body": "Welcome to the live room. Messages broadcast instantaneously over WebSocket.",
+      "isModerator": true,
+      "createdAt": "2026-12-28T10:13:28.585Z"
+    }
+  ],
+  "reports": [
+    {
+      "id": "rep-1",
+      "reporterId": "u-hana-kato",
+      "targetType": "comment",
+      "targetId": "cmt-4",
+      "reason": "Creator review request",
+      "details": "Flagged for moderation queue demonstration.",
+      "status": "pending",
+      "createdAt": "2026-12-27T10:13:28.585Z"
+    }
+  ],
+  "moderationActions": [],
+  "userProfiles": [
+    {
+      "id": "u-elena-rostova",
+      "email": "elena@atelier.example",
+      "username": "ateliernocturne",
+      "displayName": "Elena Rostova",
+      "role": "creator",
+      "accountStatus": "active"
+    },
+    {
+      "id": "u-soren-lind",
+      "email": "soren@monolith.example",
+      "username": "monolithoptics",
+      "displayName": "Soren Lind",
+      "role": "creator",
+      "accountStatus": "active"
+    },
+    {
+      "id": "u-kenji-mori",
+      "email": "kenji@voltage.example",
+      "username": "voltagestudies",
+      "displayName": "Kenji Mori",
+      "role": "creator",
+      "accountStatus": "active"
+    },
+    {
+      "id": "u-hana-kato",
+      "email": "hana@fieldnotes.example",
+      "username": "fieldnotes",
+      "displayName": "Hana Kato",
+      "role": "creator",
+      "accountStatus": "active"
+    }
+  ],
+  "analyticsSeries": [
+    {
+      "date": "Dec 15",
+      "views": 12400,
+      "watchMinutes": 38200,
+      "impressions": 92000,
+      "subscribersGained": 180
+    },
+    {
+      "date": "Dec 16",
+      "views": 14793,
+      "watchMinutes": 43511,
+      "impressions": 103200,
+      "subscribersGained": 227
+    },
+    {
+      "date": "Dec 17",
+      "views": 17186,
+      "watchMinutes": 48822,
+      "impressions": 114400,
+      "subscribersGained": 274
+    },
+    {
+      "date": "Dec 18",
+      "views": 19579,
+      "watchMinutes": 54133,
+      "impressions": 125600,
+      "subscribersGained": 181
+    },
+    {
+      "date": "Dec 19",
+      "views": 21972,
+      "watchMinutes": 59444,
+      "impressions": 136800,
+      "subscribersGained": 228
+    },
+    {
+      "date": "Dec 20",
+      "views": 14565,
+      "watchMinutes": 43755,
+      "impressions": 103000,
+      "subscribersGained": 275
+    },
+    {
+      "date": "Dec 21",
+      "views": 16958,
+      "watchMinutes": 49066,
+      "impressions": 114200,
+      "subscribersGained": 182
+    },
+    {
+      "date": "Dec 22",
+      "views": 19351,
+      "watchMinutes": 54377,
+      "impressions": 125400,
+      "subscribersGained": 229
+    },
+    {
+      "date": "Dec 23",
+      "views": 21744,
+      "watchMinutes": 59688,
+      "impressions": 136600,
+      "subscribersGained": 276
+    },
+    {
+      "date": "Dec 24",
+      "views": 24137,
+      "watchMinutes": 64999,
+      "impressions": 102800,
+      "subscribersGained": 183
+    },
+    {
+      "date": "Dec 25",
+      "views": 16730,
+      "watchMinutes": 49310,
+      "impressions": 114000,
+      "subscribersGained": 230
+    },
+    {
+      "date": "Dec 26",
+      "views": 19123,
+      "watchMinutes": 54621,
+      "impressions": 125200,
+      "subscribersGained": 277
+    },
+    {
+      "date": "Dec 27",
+      "views": 21516,
+      "watchMinutes": 59932,
+      "impressions": 136400,
+      "subscribersGained": 184
+    },
+    {
+      "date": "Dec 28",
+      "views": 23909,
+      "watchMinutes": 65243,
+      "impressions": 102600,
+      "subscribersGained": 231
+    }
+  ],
+  "settings": {
+    "theme": "light",
+    "autoplay": true,
+    "defaultQuality": "auto",
+    "captionsEnabled": false,
+    "pauseWatchHistory": false,
+    "pauseSearchHistory": false,
+    "restrictedMode": false,
+    "language": "en",
+    "emailNotifications": true,
+    "inAppNotifications": true
+  }
+}
